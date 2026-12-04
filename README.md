@@ -5,8 +5,7 @@
 Junyang Shu and Yongtao Wang  
 Accepted at AAAI 2027
 
-**arXiv** · Link coming soon.
-<!-- Replace the line above with [Read the paper on arXiv](https://arxiv.org/abs/ARXIV_ID) once the ID is confirmed. -->
+[Read the paper on arXiv](https://arxiv.org/abs/2612.05151)
 
 PSM learns what to retain, update, and forget from the action-prediction objective for memory-dependent robotic manipulation.
 
@@ -16,4 +15,4 @@ PSM learns what to retain, update, and forget from the action-prediction objecti
 
 ## Code
 
-The model implementation, training code, and inference code will be released in this repository. Stay tuned!
+The model implementation, training code, and inference code will be released in this repository.
